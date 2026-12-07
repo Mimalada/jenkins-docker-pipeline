@@ -4,6 +4,7 @@ services:
     working_dir: /app
     volumes:
       - .:/app
+      - /app/node_modules
     command: sh -c "npm ci && npm run build"
 
   testes:
@@ -11,4 +12,5 @@ services:
     working_dir: /app
     volumes:
       - .:/app
+      - /app/node_modules
     command: sh -c "npm ci && npm test"
