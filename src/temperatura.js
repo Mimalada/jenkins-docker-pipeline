@@ -1,4 +1,4 @@
-function fahrenheitParaCelsius(f {
+function fahrenheitParaCelsius(f) {
     return (f - 32) * 5 / 9;
 }
 
