@@ -1,0 +1,30 @@
+{
+  "name": "jenkins-docker-pipeline",
+  "version": "1.0.0",
+  "description": "Pipeline de integração contínua utilizando Jenkins e Docker para build e testes unitários de JavaScript em containers isolados",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },"scripts": {
+    "build": "babel src --out-dir dist",
+    "test": "jest --runInBand"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mimalada/jenkins-docker-pipeline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mimalada/jenkins-docker-pipeline/issues"
+  },
+  "homepage": "https://github.com/Mimalada/jenkins-docker-pipeline#readme",
+  "devDependencies": {
+    "@babel/cli": "^7.29.17",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "jest": "^30.5.2"
+  }
+}
