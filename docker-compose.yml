@@ -1,0 +1,14 @@
+services:
+  build:
+    image: node:22
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -c "npm ci && npm run build"
+
+  testes:
+    image: node:22
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -c "npm ci && npm test"

@@ -4,17 +4,13 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                bat '''
-                    docker run --rm --name build-%BUILD_NUMBER% -v "%WORKSPACE%:/app" -w /app node:22 sh -c "npm ci && npm run build"
-                '''
+                bat 'docker compose run --rm -T build'
             }
         }
 
         stage('Testes') {
             steps {
-                bat '''
-                    docker run --rm --name teste-%BUILD_NUMBER% -v "%WORKSPACE%:/app" -w /app node:22 sh -c "npm ci && npm test"
-                '''
+                bat 'docker compose run --rm -T testes'
             }
         }
     }
